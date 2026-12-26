@@ -1,0 +1,90 @@
+[
+  { "name": "Nike Run", "type": "running shoes", "price": 2500, "stock": true },
+  {
+    "name": "Puma Fast",
+    "type": "running shoes",
+    "price": 4500,
+    "stock": true
+  },
+  {
+    "name": "Adidas Go",
+    "type": "running shoes",
+    "price": null,
+    "stock": true
+  },
+  {
+    "name": "Campus Lite",
+    "type": "running shoes",
+    "price": 3000,
+    "stock": true
+  },
+  {
+    "name": "Reebok Sprint",
+    "type": "running shoes",
+    "price": 2000,
+    "stock": false
+  },
+
+  {
+    "name": "Bata Classic",
+    "type": "casual shoes",
+    "price": 1500,
+    "stock": true
+  },
+  {
+    "name": "Nike Street",
+    "type": "casual shoes",
+    "price": 3500,
+    "stock": true
+  },
+  {
+    "name": "Puma Urban",
+    "type": "casual shoes",
+    "price": "2800",
+    "stock": true
+  },
+  {
+    "name": "Sparx Casual",
+    "type": "casual shoes",
+    "price": 1200,
+    "stock": true
+  },
+  {
+    "name": "Woodland Classic",
+    "type": "casual shoes",
+    "price": null,
+    "stock": true
+  },
+
+  { "name": "Nike Cotton", "type": "t-shirt", "price": 1000, "stock": true },
+  { "name": "Puma Sports", "type": "t-shirt", "price": 1500, "stock": true },
+  { "name": "Adidas Basic", "type": "t-shirt", "price": 800, "stock": true },
+  { "name": "Roadster Casual", "type": "t-shirt", "price": 500, "stock": true },
+  { "name": "Levis Classic", "type": "t-shirt", "price": 1200, "stock": true },
+
+  {
+    "name": "Skybags Travel",
+    "type": "backpack",
+    "price": 1800,
+    "stock": true
+  },
+  {
+    "name": "Wildcraft Adventure",
+    "type": "backpack",
+    "price": 3000,
+    "stock": true
+  },
+  {
+    "name": "American Tourister",
+    "type": "backpack",
+    "price": 4000,
+    "stock": true
+  },
+  {
+    "name": "Puma Backpack",
+    "type": "backpack",
+    "price": 2200,
+    "stock": false
+  },
+  { "name": "Gear Laptop Bag", "type": "backpack", "price": 900, "stock": true }
+]

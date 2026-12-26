@@ -1,0 +1,11 @@
+﻿Test Number,Question,Expected Result,Actual Result,AI Status,Pass or Fail
+1,Running shoes under 3000,"matches: [('Nike Run', 2500), ('Campus Lite', 3000)]","matches: [('Nike Run', 2500), ('Campus Lite', 3000)]",Verified,PASS
+2,Running shoes under 1000,"alternatives: [('Nike Run', 2500), ('Campus Lite', 3000)]","alternatives: [('Nike Run', 2500), ('Campus Lite', 3000)]",Rejected - fallback used,PASS
+3,Casual shoes under 3000,"matches: [('Sparx Casual', 1200), ('Bata Classic', 1500), ('Puma Urban', 2800)]","matches: [('Sparx Casual', 1200), ('Bata Classic', 1500), ('Puma Urban', 2800)]",Verified,PASS
+4,T-shirts under 1000,"matches: [('Roadster Casual', 500), ('Adidas Basic', 800), ('Nike Cotton', 1000)]","matches: [('Roadster Casual', 500), ('Adidas Basic', 800), ('Nike Cotton', 1000)]",Verified,PASS
+5,Backpacks under 2000,"matches: [('Gear Laptop Bag', 900), ('Skybags Travel', 1800)]","matches: [('Gear Laptop Bag', 900), ('Skybags Travel', 1800)]",Verified,PASS
+6,Running shoes under 2000,"alternatives: [('Nike Run', 2500), ('Campus Lite', 3000)]","alternatives: [('Nike Run', 2500), ('Campus Lite', 3000)]",Rejected - fallback used,PASS
+7,Running shoes,"matches: [('Nike Run', 2500), ('Campus Lite', 3000), ('Puma Fast', 4500)]","matches: [('Nike Run', 2500), ('Campus Lite', 3000), ('Puma Fast', 4500)]",Verified,PASS
+8,"Casual shoes under ₹2,800","matches: [('Sparx Casual', 1200), ('Bata Classic', 1500), ('Puma Urban', 2800)]","matches: [('Sparx Casual', 1200), ('Bata Classic', 1500), ('Puma Urban', 2800)]",Verified,PASS
+9,Backpacks under 500,"alternatives: [('Gear Laptop Bag', 900), ('Skybags Travel', 1800)]","alternatives: [('Gear Laptop Bag', 900), ('Skybags Travel', 1800)]",Rejected - fallback used,PASS
+10,Laptops under 50000,unsupported: [],unsupported: [],Not required,PASS
